@@ -1,14 +1,13 @@
 pluginManagement {
-    repositories { google(); maven("https://maven-central.storage-download.googleapis.com/maven2/"); mavenCentral(); gradlePluginPortal() }
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
 }
 dependencyResolutionManagement {
     repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
-    repositories {
-        google()
-        maven("https://maven-central.storage-download.googleapis.com/maven2/")
-        mavenCentral()
-        maven("https://jitpack.io")
-    }
+    repositories { google(); mavenCentral(); maven("https://jitpack.io") }
 }
-rootProject.name = "CSLauncherX"
-include(":core", ":app", ":hostagent")
+rootProject.name = "ClownClient"
+include(":core", ":hostagent", ":desktop")
